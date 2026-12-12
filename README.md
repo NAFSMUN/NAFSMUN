@@ -6,7 +6,7 @@
 
 ###
 
-<h2 align="left">Software Developer💻 | Content Creator▶️| C.S Engineering Undergrad⚙️.</h2>
+<h2 align="left"Content Creator▶️| C.S Engineering Undergrad⚙️.</h2>
 
 ###
 
